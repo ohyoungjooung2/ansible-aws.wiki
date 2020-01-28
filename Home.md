@@ -1,4 +1,4 @@
-Welcome to the ansible-aws wiki!(Under construction: When I have time)
+Welcome to the ansible-aws wiki!  (**Under construction: When I have time)**
 
 This repo is for creating ci/cd with ansible+awscodecommit+aws codedeploy+pipeline.
 We need to setup aws credentials for aws cli and ansible with .bashrc file.
@@ -7,12 +7,12 @@ We need to setup aws credentials for aws cli and ansible with .bashrc file.
 
 * Setup ansible(installation)
 
-      oyj@controller:~$ mkdir ansible_aws
+       oyj@controller:~$ mkdir ansible_aws
       
 
     
 
-Example)
+ **Example)**
 
 
       (node_dp) oyj@controller:~/deploy_aws$ cat ~/.bashrc  | tail -3
@@ -21,17 +21,19 @@ Example)
       export AWS_SECRET_ACCESS_KEY=musomekeyAYEwnHORVFEZHK2hgF #this is for aws cli(secret key)
 
 
-1. Create codecommit repo.
+**1. Create codecommit repo.**
 
 
 
        test
 
 
-2. Git commit and push.
+**2. Git commit and push.**
 
        test
 
 
-3. Create deployment 
-4. Create pipeline.
+**3. Create deployment**
+
+
+**4. Create pipeline.**
