@@ -1,7 +1,8 @@
 Welcome to the ansible-aws wiki!  (**Under construction: When I have time)**
 
 This repo is for creating ci/cd with ansible+awscodecommit+aws codedeploy+pipeline.
-We need to setup aws credentials for aws cli and ansible with .bashrc file.
+
+ To setup aws credentials for aws cli and ansible with .bashrc file.
 
 [https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html)
 
