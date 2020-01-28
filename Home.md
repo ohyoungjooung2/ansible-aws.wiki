@@ -38,3 +38,7 @@ This repo is for creating ci/cd with ansible+awscodecommit+aws codedeploy+pipeli
 
 
 **4. Create pipeline.**
+
+      Deploy node_auth nodejs app.
+
+
